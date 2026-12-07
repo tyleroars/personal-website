@@ -1,11 +1,11 @@
 # Tyler Yip: Token Usage
 
-The personal account token activity returned by OpenAI’s documented account/usage/read endpoint. Updated 2026-11-30T16:19:14.083Z.
+The personal account token activity returned by OpenAI’s documented account/usage/read endpoint. Updated 2026-12-07T16:05:38.371Z.
 
-- Account total: 43,236,248,954 tokens.
-- Daily total: 43,236,248,954 tokens.
-- Returned date range: 2026-03-20 to 2026-11-29.
-- Days with activity: 208.
+- Account total: 45,662,079,465 tokens.
+- Daily total: 45,662,079,465 tokens.
+- Returned date range: 2026-03-20 to 2026-12-06.
+- Days with activity: 215.
 
 ## One source for every total
 
